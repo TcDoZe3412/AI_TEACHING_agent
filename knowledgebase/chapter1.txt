@@ -1,0 +1,59 @@
+
+Chapter: Chemical Reactions and Equations
+
+Topic 1: Introduction to Chemical Reactions
+
+A chemical reaction is a process in which one or more substances are converted into new substances.
+
+The substances that take part in a chemical reaction are called reactants.
+
+The new substances formed are called products.
+
+Example:
+Magnesium reacts with oxygen to form magnesium oxide.
+
+2Mg + O2 -> 2MgO
+
+
+Topic 2: Chemical Equations
+
+A chemical equation is the symbolic representation of a chemical reaction.
+
+For example:
+2Mg + O2 -> 2MgO
+
+The substances written on the left side are reactants.
+The substances written on the right side are products.
+
+A balanced chemical equation contains an equal number of atoms of each element on both sides.
+
+
+Topic 3: Combination Reactions
+
+A combination reaction is a reaction in which two or more substances combine to form a single product.
+
+Example:
+CaO + H2O -> Ca(OH)2
+
+
+Topic 4: Decomposition Reactions
+
+A decomposition reaction is a reaction in which one compound breaks down into two or more simpler substances.
+
+Example:
+CaCO3 -> CaO + CO2
+
+
+Topic 5: Displacement Reactions
+
+A displacement reaction occurs when a more reactive element displaces a less reactive element from its compound.
+
+Example:
+Fe + CuSO4 -> FeSO4 + Cu
+
+
+Topic 6: Oxidation and Reduction
+
+Oxidation involves the addition of oxygen or removal of hydrogen.
+
+Reduction involves the removal of oxygen or addition of hydrogen.

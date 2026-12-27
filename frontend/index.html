@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Teaching Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>AI Teaching Agent</h1>
+        <p>Your personal learning assistant</p>
+    </header>
+
+    <main>
+        <section class="chapter-section">
+            <h2 id="chapter-name">Loading chapter...</h2>
+            <p id="chapter-details"></p>
+        </section>
+
+        <section class="topics-section">
+            <h2>Chapter Topics</h2>
+            <div id="topics-list">
+                Loading topics...
+            </div>
+        </section>
+
+        <section class="lesson-section">
+           <h2 id="lesson-title">Select a topic to begin</h2>
+           <div id="chapter-content">
+        Your lesson will appear here.
+           </div>
+        </section>
+      <section class="doubt-section">
+
+    <h2>Ask Your Doubt</h2>
+
+    <p>Have a question about this chapter? Ask here!</p>
+
+    <div class="chat-box" id="chat-box">
+        <p class="bot-message">
+            Hello! Ask me anything about this chapter.
+        </p>
+    </div>
+
+    <div class="question-area">
+
+        <input
+            type="text"
+            id="question-input"
+            placeholder="Type your question here..."
+        >
+
+        <button onclick="askQuestion()">
+            Ask
+        </button>
+
+    </div>
+
+</section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
